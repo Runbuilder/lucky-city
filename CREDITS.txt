@@ -1,12 +1,12 @@
 LUCKY CITY · SEOUL
 
-서울역 동측 광장 · 숭례문 · 남대문시장4길 C01 · 제작 자료와 라이선스
+서울역 동측 광장 · 숭례문 · 남대문시장4길 · 통일로 · 서울적십자병원 C01 / H01 · 제작 자료와 라이선스
 
 © OpenStreetMap contributors · Open Database License 1.0
 https://www.openstreetmap.org/copyright
 원본 지도에서 타일을 자르고 좌표를 EPSG:5179로 변환했습니다. 포장 폭, 높이와 소품 배치는 현장 기준과 다를 수 있습니다.
 지도 원천과 가공 과정은 프로젝트의 data/meta/sources.csv, data/tiles, tools/geo에 보관합니다.
-가공 공간 데이터는 ‘만든 사람들’에서 Lucky-City-Seoul-Map.zip으로 내려받을 수 있습니다.
+가공 공간 데이터는 ‘자료 출처 및 라이선스’에서 Lucky-City-Seoul-Map.zip으로 내려받을 수 있습니다.
 지도 DB 제공 조건 · ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/
 지도 DB 제공 범위는 동봉한 지도 자료에 한합니다. 게임, 음악, 대사 및 모델의 배포 조건과 구별합니다.
 3D-GloBFP (Che et al., 2020 reference year) · CC BY 4.0
@@ -31,6 +31,15 @@ https://polyhaven.com/a/concrete_pavers_02
 https://polyhaven.com/a/concrete_wall_004
 SUIT · https://github.com/sunn-us/SUIT · SIL Open Font License 1.1
 개발 환경 · Blender 5.2 LTS, TypeScript, Vite, Three.js, Rapier
+
+통일로와 서울적십자병원 · 2026년 12월 16~17일 대조
+https://www.openstreetmap.org/way/463187990
+https://www.rch.or.kr/web/rchseoul/contents/map
+https://www.rch.or.kr/web/rchseoul/contents/in-hospital_layout
+https://kko.to/zRZK1a0bRF
+© OpenStreetMap contributors. 본관과 주변 도로의 평면을 기존 EPSG:5179 기준에 맞추고 서대문역 지반고로 경사를 추정했습니다.
+병원 안내와 카카오맵 로드뷰(2026년 7월 촬영)는 외관과 배치의 참고 자료입니다. 원본 사진은 포함하지 않았습니다.
+병실, 직원, 이송, 처치, 비용, 무료 승차와 사고 결과는 게임을 위한 각색입니다. 병원과의 제휴 관계는 없습니다.
 
 
 SUIT
