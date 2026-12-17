@@ -4082,12 +4082,21 @@ vec3 faceColour(float id,vec2 uv,float strength,float pigment){
  vec3 broadSide=portraitTex(sideUV,2.759).rgb*colour*gain.rgb;
  float centerPore=clamp(dot(albedo-broad,luma)/max(.075,dot(broad,luma)),-.254,.156);
  float sidePore=clamp(dot(sidePigment-broadSide,luma)/max(.075,dot(broadSide,luma)),-.139,.115);
- bool mature=n==10.||n==11.||n==12.||n==15.||n==20.||n==28.||n==29.||n>=32.;
- float sharp=mix(sidePore*.361,centerPore*(mature?.968:.675),continuity)*close;
- float softVariance=mix(dot(sidePigment-nominal,luma),dot(albedo-nominal,luma),continuity);
- float relief=(mature?.261:.146)*clamp(softVariance/max(.07,dot(nominal,luma)),-.239,.256);
- float finePores=sharedDetail*mix(.942,.611,continuity);
- vec3 corrected=nominal*(1.+finePores+sharp+relief);
+ vec3 corrected;
+ bool marketFace=n==32.||n==33.;
+ // The new pair carry different studio fill in their front and side
+ // references. Bare skin shares its base pigment and grain with the throat.
+ if(marketFace){
+   float fine=mix(.245*sidePore,.334*centerPore,continuity)*close;
+   corrected=nominal*(1.+sharedDetail*mix(.963,.88,continuity)+fine);
+ }else{
+   bool mature=n==10.||n==11.||n==12.||n==15.||n==20.||n==28.||n==29.;
+   float sharp=mix(sidePore*.361,centerPore*(mature?.968:.675),continuity)*close;
+   float softVariance=mix(dot(sidePigment-nominal,luma),dot(albedo-nominal,luma),continuity);
+   float relief=(mature?.261:.146)*clamp(softVariance/max(.07,dot(nominal,luma)),-.239,.256);
+   float finePores=sharedDetail*mix(.942,.611,continuity);
+   corrected=nominal*(1.+finePores+sharp+relief);
+ }
  // Pinnae are part of the head grid. Along their anterior attachment
  // UV0 is faded all the way out. Only the folds pick up relief from
  // the local grayscale profile in the second row of silk01. Every ear
@@ -4118,12 +4127,18 @@ vec3 faceColour(float id,vec2 uv,float strength,float pigment){
  vec2 cheek=vec2((u-.044)/.022,(y-1.63)/.016);
  float flush=exp(-dot(cheek,cheek))*(1.-smoothstep(-.092,-.05,bindPos.z));
  corrected*=1.+vec3(.026,-.009,-.004)*flush;
- if(n>=32.){
-   // Retain the smile creases around the eyes and mouth, and soft
-   // stubble. Blend luminance only, never import a second skin tone.
-   float rim=(1.-smoothstep(.037,.069,u))*smoothstep(1.552,1.578,y)*(1.-smoothstep(1.69,1.739,y));
-   float value=clamp(dot(albedo,luma)/max(.063,dot(nominal,luma)),.38,1.292);
-   corrected*=mix(1.,value,rim*(n==32.?.65:.88)*smoothstep(.06,.659,continuity));
+ if(marketFace){
+   // Keep the nasolabial fold and creases below the eye from the same
+   // scan, without multiplying the forehead and cheek by its illumination.
+   // The difference of mips is signed; flat skin has no offset.
+   float foldU=.014+.015*(1.-smoothstep(1.574,1.616,y));
+   float lines=1.-smoothstep(.003,.011,abs(u-foldU));
+   lines*=smoothstep(1.57,1.589,y)*(1.-smoothstep(1.613,1.624,y));
+   float underEye=length(vec2((u-.036)/.026,(y-1.642)/.008));
+   float etch=max(lines,1.-smoothstep(.41,1.56,underEye));
+   float ridges=dot(broad-portraitTex(centre,4.24).rgb*colour,luma)/max(.08,dot(nominal,luma));
+   float detail=clamp(.47*ridges+.26*centerPore*close,-.105,.069);
+   corrected*=1.+etch*detail*smoothstep(.12,.8,continuity);
  }
  vec3 surface=mix(corrected,albedo,feature*bridge);
  float pixelSpan=length(fwidth(bindPos));
