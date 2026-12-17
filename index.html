@@ -6,17 +6,76 @@
 <meta name="theme-color" content="#0b1218">
 <title>LUCKY CITY · SEOUL</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23162426'/%3E%3Cpath fill='%2350efba' d='M16 1Q15 15 1 16Q15 17 16 31Q17 17 31 16Q17 15 16 1'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BtgmJf8T.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bgm9EcZ5.css">
+<!-- Keep the wordmark and loading state in the first response, even on a cold cache. -->
+<style>
+  html{background:#061620}
+  #cover h1{position:relative;width:2.79em;aspect-ratio:346/222;transform-origin:50% 50%}
+  #cover h1 svg{display:block;width:100%;height:100%;overflow:visible}
+  #arrival{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1;
+    background:radial-gradient(ellipse at 52% 30%,#1a638042 0%,transparent 52%),
+      radial-gradient(ellipse at 23% 80%,#0da18935,transparent 55%),
+      radial-gradient(ellipse at 90% 64%,#1365a940,transparent 54%),#051522}
+  #arrival:before,#arrival:after{content:"";position:absolute;width:108vmin;height:108vmin;top:56%;left:50%;transform:translate(-50%,-50%);border:1px solid #86f6ee12;border-radius:50%;
+    box-shadow:0 0 0 1.2vmin #64cfed06,0 0 0 8vmin #0d50721c,0 0 0 8.1vmin #75cdff0c,0 0 0 24vmin #78e5ff03,0 0 0 24.1vmin #75cdff09;
+    mask-image:linear-gradient(transparent 0%,black 30%,#0008 60%,transparent 91%)}
+  #arrival:after{width:79vmin;height:79vmin;box-shadow:0 0 12vmin #4dfdd80b,inset 0 0 9vmin #56c8ff10;transform:translate(-50%,-50%) skewX(-6deg)}
+  #cover.arriving{position:fixed;inset:0;isolation:isolate;margin:0;display:block;width:100%;height:100%;padding:0;z-index:10}
+  #cover.arriving>:not(#arrival,header,#loading),#cover.arriving .eyebrow{display:none}
+  #cover.arriving header{position:absolute;margin:0;inset:0;width:auto;height:100%;--mark:min(77vw,67vh,810px)}
+  #cover.arriving h1{position:absolute;top:50%;left:50%;width:var(--mark);margin:0;transform:translate(-50%,-50%)}
+  #cover.arriving .brand{position:absolute;top:calc(50% + var(--mark)*.37);left:50%;transform:translateX(-50%);white-space:nowrap;
+    font:900 clamp(12px,2.08vmin,23px)/1 Arial,sans-serif;color:#b2eaff;letter-spacing:.47em;padding-left:.47em}
+  #cover.arriving .brand:after{display:none}
+  #cover #loading{position:absolute;left:50%;bottom:max(6%,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(70vw,376px);min-height:0;margin:0;
+    font:600 clamp(12px,1.56vmin,18px)/1.45 "Malgun Gothic",sans-serif;color:#c4ddea;pointer-events:none}
+  #loading>div{display:flex;gap:1em;align-items:end;justify-content:space-between}
+  #loadText{overflow-wrap:anywhere}
+  #loadPct{font:700 1em/1.45 Arial,sans-serif;color:#7cebcf;font-variant-numeric:tabular-nums}
+  #loading progress{display:block;width:100%;height:3px;margin:1.42vh 0 0;border:0;background:#eaffff20;appearance:none;color:#50efba}
+  #loading progress::-webkit-progress-bar{background:none}
+  #loading progress::-webkit-progress-value{background:linear-gradient(100deg,#50efba,#62bcff)}
+  #loading progress::-moz-progress-bar{background:#50efba}
+  @media(max-height:480px){#cover.arriving header{--mark:min(64vw,58vh)}#cover #loading{bottom:4%}}
+</style>
+  <script type="module" crossorigin src="./assets/index-C7mXOP6p.js"></script>
+  <link id="city-theme" rel="preload" as="style" crossorigin href="./assets/index-C5SprJGd.css">
 </head>
 <body>
 <canvas id="city" tabindex="-1" aria-label="서울역 동측 광장"></canvas>
 <div id="grain"></div>
-<section id="cover">
+<section id="cover" class="arriving">
   <div class="cover-bg"></div>
+  <div id="arrival" aria-hidden="true"></div>
   <header>
     <div class="eyebrow"><span class="star"></span> 제 1 장 <i></i> 서울에 도착한 날</div>
-    <h1><span>LUCKY</span><span>CITY<span class="four"><b></b><b></b><b></b><b></b></span></span></h1>
+    <h1 aria-label="LUCKY CITY">
+      <svg viewBox="0 0 346 222" role="img" aria-labelledby="lucky-title">
+        <title id="lucky-title">LUCKY CITY</title>
+        <defs>
+          <linearGradient id="tide-type" gradientUnits="userSpaceOnUse" x1="0" y1="81" x2="248" y2="14">
+            <stop stop-color="#54edb4"/><stop offset=".55" stop-color="#4fe8db"/><stop offset="1" stop-color="#64baff"/>
+          </linearGradient>
+          <path id="type-c" d="M58 37H35V24C35 18 34 16 29 16S23 18 23 24V77C23 83 24 85 29 85S35 83 35 77V59H58V76Q58 102 29 102T0 76V25Q0 -1 29 -1T58 25Z"/>
+          <path id="type-y" d="M0 0H23L32 40L41 0H64L43 63V101H20V63Z"/>
+          <path id="petal" d="M-2 -8Q-2 -2 -9 -2H-26A21 21 0 1 1 -2 -26Z"/>
+        </defs>
+        <g transform="translate(24 2) skewX(-6)" fill="#e8fcf6">
+          <path d="M0 0H23V82H49V101H0Z M54 0H77V76Q77 85 83 85T89 76V0H112V76Q112 102 83 102T54 76Z"/>
+          <use href="#type-c" x="118"/>
+          <path d="M182 0H205V40L220 0H244L224 45L245 101H220L205 54V101H182Z"/>
+          <use href="#type-y" x="246"/>
+          <g transform="translate(0 115)" fill="url(#tide-type)">
+            <use href="#type-c"/>
+            <path d="M65 0H88V101H65Z M93 0H154V19H135V101H112V19H93Z"/>
+            <use href="#type-y" x="156"/>
+          </g>
+        </g>
+        <g transform="translate(287 168) rotate(14)">
+          <use href="#petal" fill="#7ae3bf"/><use href="#petal" transform="rotate(90)" fill="#61baff"/>
+          <use href="#petal" transform="rotate(180)" fill="#61baff"/><use href="#petal" transform="rotate(270)" fill="#7ae3bf"/>
+        </g>
+      </svg>
+    </h1>
     <div class="brand">S E O U L</div>
   </header>
   <nav id="choices" hidden>
@@ -28,7 +87,7 @@
     <button data-id="settings">환경 설정</button>
 
   </nav>
-  <div id="loading"><div><span id="loadText">서울역에서 만나요</span><span id="loadPct">0%</span></div><progress value="0" max="1"></progress></div>
+  <div id="loading"><div><span id="loadText">서울역에서 만나요</span><span id="loadPct">0%</span></div><progress value="0" max="1" aria-labelledby="loadText"></progress></div>
   <div class="coverInfo"><b>서울역 광장</b><small>37° 33′ N &nbsp; 126° 58′ E</small></div>
   <div class="legal"><strong>© Runbuilder</strong><button data-id="credits">자료 출처 · 라이선스</button><span>© OpenStreetMap contributors · ODbL</span></div>
   <div class="keys" id="menuKeys" hidden><kbd>↑ ↓</kbd>선택 <kbd>Enter</kbd>확인</div>
