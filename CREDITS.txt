@@ -1,6 +1,6 @@
 LUCKY CITY · SEOUL
 
-서울역 동측 광장 · 숭례문 · 남대문시장4길 · 통일로 · 서울적십자병원 C01 / H01 · 제작 자료와 라이선스
+서울역 동측 광장 · 숭례문 · 남대문시장4길 · 통일로 · 서울적십자병원 · 남산 C01 / H01 / N01 · 제작 자료와 라이선스
 
 © OpenStreetMap contributors · Open Database License 1.0
 https://www.openstreetmap.org/copyright
@@ -13,6 +13,13 @@ https://www.openstreetmap.org/copyright
 https://zenodo.org/records/15487006
 https://creativecommons.org/licenses/by/4.0/
 지도와 평면이 겹치는 일부 건물의 높이 추정을 위해 재투영 후 수치를 추렸습니다.
+남산에서 본 서울 원경은 2020년 추정 높이와 평면을 집계해 단순화한 시각화입니다.
+남산 지형 · Terrain Tiles via AWS / Mapzen · SRTM data courtesy of the U.S. Geological Survey
+https://registry.opendata.aws/terrain-tiles/
+남산의 일부 지형과 건물 높이, 케이블카 역·광장·전망대 내부는 보행과 시야를 위해 보정·재구성했습니다.
+https://www.namsancablecar.com/usage.html
+https://www.seoultower.co.kr/visit/cablecar
+https://www.nseoultower.co.kr/visit/observatory.asp
 지반고 보조 기준 · 서울교통공사 역사 심도 정보 (2024.11.04)
 https://data.seoul.go.kr/dataList/OA-13305/F/1/datasetView.do
 서울역 1·4호선 인근 값으로 남북 경사를 정했고 동측과 북측은 회현·시청역 인근 값으로 보정했습니다.
