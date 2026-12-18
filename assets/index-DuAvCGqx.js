@@ -6189,7 +6189,7 @@ streetP=(modelMatrix*vec4(position,1.)).xyz;`),S.uniforms.daylight=A,S.fragmentS
      <footer>${l}</footer>
      ${this.failure?"<p>"+yA(this.failure)+"</p>":""}
      ${TQ("Enter",h)}
-     ${t||Q?TQ("KeyX",Q?"이송 중 탈출 · 돌아가기":"거리로 돌아가기"):""}
+     ${t||Q?TQ("KeyX",Q?"탈출하기":"거리로 돌아가기"):""}
    </article></div>`}overlay(A,I){const g=A.phase==="brief",C=A.phase==="pause",i=A.phase==="clear";if(A.mission)return this.rescueOverlay(A);const t=I.life.state.escapes,Q=i?"탈출 성공":C?"일시 정지":g?"서울  /  지하 탈출":"탈출 실패",e=i?A.result:C?A.title:g?"닫힌 철문":"정신을 잃었다",E=g?"“나도 일당 준다고 해서 왔어요. 내 옆에 있던 사람은 어젯밤에 끌려갔고요.”":C?ub[A.level]:i?A.safe?"“우리 둘 다 집에 갈 수 있겠네요.”":A.helped?"철문 너머로 지훈의 발소리가 멀어졌다.":"창고 어딘가에 아직 사람이 남아 있다.":"몸을 낮춰 엄폐하고 구급함으로 치료하세요. 경보를 끄면 지원 요청을 막을 수 있습니다.",o=[["경비 제압",A.downed],["명중",A.hits+" / "+A.shots],["머리 명중",A.headshots],["투척",A.throws]],s=t!=null&&t.best?"　최고 "+za(t.best/100):"";return`<div class="evOverlay"><article>
     <small>${cc[A.level]}　 /　 ${Q} ${g?"":"　 "+za(A.time)}</small><h1>${yA(e)}</h1>
     <p>${yA(E)}</p>
@@ -6200,7 +6200,7 @@ streetP=(modelMatrix*vec4(position,1.)).xyz;`),S.uniforms.daylight=A,S.fragmentS
     <footer>${Va()?"체험 장면은 본편에 저장되지 않습니다.":i?"탈출 기록을 저장하고 거리로 돌아갑니다.":"본편의 시간과 소지품은 유지됩니다."}${s}</footer>
     ${this.failure?"<p>"+yA(this.failure)+"</p>":""}
     ${TQ("Enter",i?Va()?"거리로 복귀":"기록 저장 · 복귀":g?"진입하기":C?"계속하기":"다시 시도")}
-    ${i?"":TQ("KeyX",A.phase==="lost"?"이송 중 탈출 · 돌아가기":"거리로 돌아가기")}</article></div>`}discard(A){this.code!=="discard"&&(this.reset(),this.code="discard",this.nodes.clear(),this.root.innerHTML='<div class="evDiscard"><span></span><p role="status"><b></b><em></em></p><div></div></div>');const I=A>=.21&&A<2.39?"다른 창고로 옮겨. 여기 들켰어.":A>=4.39&&A<5.9?"잠깐, 신호 걸렸다.":A>=5.96&&A<7.45?"지금이야…":A>=8.65&&A<9.96?"숨자. 차가 멀어질 때까지.":"";this.text(".evDiscard b",A>=5.96?"도원":"조직원"),this.text(".evDiscard em",I),this.at(".evDiscard p").hidden=!I,this.text(".evDiscard span",A>=2.86&&A<4.94?"잠시 후　 /　 서울역 앞":"");const g=Math.max(1-A/.18,1-Math.abs(A-2.55)/.1,1-Math.abs(A-5.1)/.1,(A-9.84)/.16);this.at(".evDiscard div").style.opacity=String(P(g,0,1))}hud(){const A=[["KeyQ","앉기"],["Space","회피"],["KeyF","치료"],["KeyE","행동"],["KeyG","잡기"],["KeyH","전환"],["KeyR","장전"],["KeyU","밀기"],["KeyK","발차기"],["KeyT","조준"],["KeyJ","공격"]];return`<div class="evShade"></div>
+    ${i?"":TQ("KeyX",A.phase==="lost"?"탈출하기":"거리로 돌아가기")}</article></div>`}discard(A){this.code!=="discard"&&(this.reset(),this.code="discard",this.nodes.clear(),this.root.innerHTML='<div class="evDiscard"><span></span><p role="status"><b></b><em></em></p><div></div></div>');const I=A>=.21&&A<2.39?"다른 창고로 옮겨. 여기 들켰어.":A>=4.39&&A<5.9?"잠깐, 신호 걸렸다.":A>=5.96&&A<7.45?"지금이야…":A>=8.65&&A<9.96?"숨자. 차가 멀어질 때까지.":"";this.text(".evDiscard b",A>=5.96?"도원":"조직원"),this.text(".evDiscard em",I),this.at(".evDiscard p").hidden=!I,this.text(".evDiscard span",A>=2.86&&A<4.94?"잠시 후　 /　 서울역 앞":"");const g=Math.max(1-A/.18,1-Math.abs(A-2.55)/.1,1-Math.abs(A-5.1)/.1,(A-9.84)/.16);this.at(".evDiscard div").style.opacity=String(P(g,0,1))}hud(){const A=[["KeyQ","앉기"],["Space","회피"],["KeyF","치료"],["KeyE","행동"],["KeyG","잡기"],["KeyH","전환"],["KeyR","장전"],["KeyU","밀기"],["KeyK","발차기"],["KeyT","조준"],["KeyJ","공격"]];return`<div class="evShade"></div>
     <div class="evTask"><small></small><b></b><span></span></div>
     <div class="evRight">${TQ("KeyV","1인칭","시점 전환")}<time></time>${TQ("Escape",$n("M8 6V18 M16 6V18"),"일시 정지")}</div>
     <div class="evSignal"></div><div class="evInfo"></div><div class="evLabels"></div>
