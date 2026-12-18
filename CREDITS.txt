@@ -54,6 +54,49 @@ https://kko.to/zRZK1a0bRF
 인물은 Blender에서 제작했습니다. 게임용 가상 인물의 앞·옆 피부 이미지, 시장 수선집과 수령대, 파출소 뒤편의 재질 원본은 OpenAI의 이미지 생성 도구로 제작했습니다.
 인물 재질에 실존 인물의 사진을 사용하지 않았습니다. 게임 안에서 획득한 티켓과 물건은 현금으로 구매하거나 교환할 수 없습니다.
 
+P16-C / 국립중앙박물관 산책 / A Walk Through the National Museum of Korea
+비공식 가상 전시. 실제 공간과 소장품을 선별해 게임용으로 재구성했고 작품 사진과 공개 3D 자료 외의 공간·조명·해설은 별도 제작했습니다.
+해설은 국립중앙박물관의 공식 도슨트 녹음이 아닙니다. 아버지의 사진 속 인물, 대화, 사연, 발표회는 모두 허구입니다. 두 친구의 모습은 OpenAI의 이미지 생성 도구로 만들었습니다.
+공공누리 제1유형 자료 제공처 국립중앙박물관 · National Museum of Korea, KOGL Type 1. https://www.kogl.or.kr/info/licenseType1.do
+개성 경천사 터 십층석탑 (본관 6753) 사진 3점. https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=4334&schM=view&searchId=search
+사진과 3D 데이터는 아래 국립중앙박물관 소장품 자료에서 가져와 게임용으로 축소, 메시 경량화, 좌표·재질 변환 및 조명 보정을 거쳤습니다.
+금동반가사유상 본관 2789 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=4358&schM=view&searchId=search
+금동반가사유상 덕수 3312 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=1256&schM=view&searchId=search
+청자 상감 구름·학무늬 매병 덕수 2182 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=1126&schM=view&searchId=search
+청자 투각 연꽃·넝쿨무늬 붓꽂이 덕수 3783 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=1296&schM=view&searchId=search
+청자 석류 모양 연적 덕수 510 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=4220&schM=view&searchId=search
+청자 오리 모양 연적 덕수 648 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=6952&schM=view&searchId=search
+분청사기 상감 물고기무늬 매병 덕수 253 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=967&schM=view&searchId=search
+분청사기 상감 인화 구름 용무늬 항아리 덕수 2411 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=1160&schM=view&searchId=search
+분청사기 박지 철채 모란무늬 자라병 덕수 6231 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=1475&schM=view&searchId=search
+백자 철화 끈무늬 병 신수 12074 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=2224&schM=view&searchId=search
+백자 철화 매화 대나무무늬 항아리 덕수 6294 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=1484&schM=view&searchId=search
+백자 달항아리 접수 702 https://www.museum.go.kr/MUSEUM/contents/M0505000000.do?relicId=941&schM=view&searchId=search
+외관 지리 참고 © OpenStreetMap contributors · https://www.openstreetmap.org/copyright
+Sky · Kloofendal 38d Partly Cloudy (Pure Sky), Poly Haven (CC0). https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+meshoptimizer 0.22 / https://github.com/zeux/meshoptimizer
+The MIT License
+
+Copyright (C) 2016-2024, by Arseny Kapoulkine (arseny.kapoulkine@gmail.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
 
 SUIT
 
