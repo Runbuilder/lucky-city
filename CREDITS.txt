@@ -172,6 +172,10 @@ THIS SOFTWARE.
 
 
 Lucky City Seoul · National Museum of Korea · 국립중앙박물관
+
+게임 속 창밖 풍경은 용산가족공원 방향과 열린마당을 참고한 생성 이미지입니다. 실제 창문에서 촬영한 사진이 아닙니다.
+게임용 재구성 작품의 질감(헤카테 부조, 명상하는 승려, 그리스·로마 두상과 기물 재질 등)은 생성한 이미지와 제작자가 구현한 모델을 조합했습니다. 한냐 가면은 소장품 사진과 추정한 형태를 함께 사용했습니다. 게임 속 관람객의 행동과 경비 대응은 허구입니다.
+The window scenery, interpretive textures and reconstructed reliefs use generated imagery. These are artistic reconstructions, separate from the collection photographs and scans credited below. Visitor and security behaviour is fictional.
 국립중앙박물관 제공. 각 소장품 및 3D 자료는 아래 해당 페이지의 공공누리 제1유형(출처표시)에 따라 이용했습니다.
 Source: National Museum of Korea. Korea Open Government License Type 1 (attribution).
 https://www.kogl.or.kr/info/licenseType1.do
