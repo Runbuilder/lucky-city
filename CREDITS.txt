@@ -157,6 +157,139 @@ Beetlemuse · Car Go Fast! · https://freesound.org/people/Beetlemuse/sounds/678
 타이어, 출발 및 엔진 소리는 녹음에서 필요한 부분을 잘라 음색, 재생 속도, 레벨과 반복 지점을 조정했습니다.
 
 
+전투와 이야기의 음악 및 현장 녹음
+2026-12-21 확인 · Creative Commons CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+게임용으로 구간 편집, 반복 연결, 음량·주파수 조정과 MP3 변환을 거쳤습니다.
+음악은 FreePD 보존본에서 가져왔습니다. 파일에 기록된 작곡가를 함께 적었습니다.
+https://github.com/0lhi/FreePD/tree/cf011c7016595833b550a88ff127f089188b25f8
+
+서관 지하 2층 · 준서와 하역장  /  Assassin  ·  Rafael Krux, CinematicWaves.com
+서관 지하 1층 · 경비실  /  Behind Enemy Lines
+서관 1층 · 직원 출입구  /  Asking Questions  ·  Rafael Krux
+남산 외곽 · 잠입과 추적  /  Night Vigil  ·  Kevin MacLeod
+본관 지하 2층 · 화물 집하장  /  Evil Incoming  ·  Kevin MacLeod
+본관 지하 1층 · 중앙 조리장  /  Guerilla Tactics
+본관 1층 · 경비 로비  /  Battle Ready
+본관 2층 · 아버지와 재회  /  Black Knight  ·  Rafael Krux, CinematicWaves.com
+본관 3층 · 대연회장  /  Strength of the Titans  ·  Kevin MacLeod
+본관 4층 · 전화 영업부  /  Final Step  ·  Rafael Krux
+본관 5층 · 지원 사무실  /  The Enemy  ·  Alexander Nakarada
+본관 6층 · 경품 시연장  /  Hit n Smash
+본관 7층 · 옥상 정원  /  Action Strike
+본관 8층 · 전산 보안실  /  Honor Bound  ·  Bryan Teoh
+본관 9층 · 백도현  /  Epic Boss Battle
+지하 창고 탈출 · 감금실  /  City Run
+지하 창고 탈출 · 콜센터  /  Spec Ops
+지하 창고 탈출 · 출차장  /  Epic Blockbuster 2  ·  Rafael Krux, CinematicWaves.com
+전투 연습  /  Abstract Anxiety  ·  Severed Personality
+이촌으로 · 차량 추격전  /  Uberpunch  ·  Alexander Nakarada
+전망대 · 소라의 제보  /  Hidden Truth  ·  Rafael Krux
+옥선수선 · 아빠의 진실  /  After the End  ·  Rafael Krux
+이촌 · 강변에서 작별  /  Go On Without Me  ·  Bryan Teoh
+9장 · 새로운 일상  /  Journey of Hope  ·  Alexander Nakarada
+9장 · 씁쓸한 결말  /  Cold Journey  ·  Alexander Nakarada
+8장 · 빼앗긴 휴대폰  /  The Ice Giants  ·  Kevin MacLeod
+8장 · 주차장까지  /  Night Attack
+서울역 · 수색 의뢰  /  Overture
+남대문 · 수선집  /  Beginning of Conflict  ·  Rafael Krux
+점심 한 끼  /  Slice of Life  ·  Bryan Teoh
+서울역 · 준서와 재회  /  Lovely Piano Song
+휴대폰 · 럭키슬롯  /  Drop Point  ·  Bryan Teoh
+병원 · 회복  /  Nostalgic Piano
+도시 · 이른 아침  /  Morning Snowflake  ·  Kevin MacLeod
+도시 · 햇살 아래  /  Summer Sidewalk  ·  Jason Shaw
+도시 · 오후 시장  /  Sloppy Bossa Loop  ·  Kevin MacLeod
+도시 · 저녁과 밤  /  Bass Meant Jazz  ·  Kevin MacLeod
+도시 · 드라이브  /  City Sunshine  ·  Kevin MacLeod
+조직의 승합차 · 탈출  /  Find Them  ·  Alexander Nakarada
+남산 케이블카와 전망대  /  Emotional Piano  ·  Rafael Krux, CinematicWaves.com
+이촌한강공원 · 버스킹 첫 곡  /  Monplaisir - Relaxing Ukulele - 02 Sincere Love  ·  Monplaisir
+https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele/Monplaisir_-_Relaxing_Ukulele_-_02_Sincere_Love/
+이촌한강공원 · 버스킹 신청곡  /  Monplaisir - Relaxing Ukulele - 05 Stay Quiet  ·  Monplaisir
+https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele/Monplaisir_-_Relaxing_Ukulele_-_05_Stay_Quiet/
+
+효과음 · Freesound / BigSoundBank
+gun_9mm_15m_in_front_m10.wav by johanwestling  ·  https://freesound.org/people/johanwestling/sounds/377789/
+AK-47 by qubodup  ·  https://freesound.org/people/qubodup/sounds/184750/
+Gunfire by qubodup  ·  https://freesound.org/people/qubodup/sounds/205588/
+Shotgun: Shots · BigSoundBank  ·  https://bigsoundbank.com/shotgun-shots-s0532.html
+Rifle: Shot #1 · BigSoundBank  ·  https://bigsoundbank.com/rifle-shot-1-s2853.html
+Rifle: Shot #2 · BigSoundBank  ·  https://bigsoundbank.com/rifle-shot-2-s2854.html
+m67_fragmentation_grenade_explosion_2.flac by qubodup  ·  https://freesound.org/people/qubodup/sounds/67470/
+Explosive.flac by qubodup  ·  https://freesound.org/people/qubodup/sounds/189778/
+Explosion far Away #1 · BigSoundBank  ·  https://bigsoundbank.com/explosion-far-away-s1023.html
+Metal ball, bounce #1 · BigSoundBank  ·  https://bigsoundbank.com/metal-ball-bounce-1-s2242.html
+Brass bullet shell casing drop onto concrete, multiple takes by GrayJoy  ·  https://freesound.org/people/GrayJoy/sounds/210102/
+Bouncing Shell Casings (Various Sizes) by GryffDavid  ·  https://freesound.org/people/GryffDavid/sounds/318964/
+Gun, loading #3 · BigSoundBank  ·  https://bigsoundbank.com/gun-loading-3-s1990.html
+Gun, loading #4 · BigSoundBank  ·  https://bigsoundbank.com/gun-loading-4-s1991.html
+Medium chain #2 · BigSoundBank  ·  https://bigsoundbank.com/medium-chain-2-s0361.html
+Pneumatic brake released · BigSoundBank  ·  https://bigsoundbank.com/pneumatic-brake-released-s1490.html
+glass_break_01 by loganzsound  ·  https://freesound.org/people/loganzsound/sounds/774250/
+Glass_Shards_Impact_05 by BlondPanda  ·  https://freesound.org/people/BlondPanda/sounds/778608/
+A Mirror Explodes · BigSoundBank  ·  https://bigsoundbank.com/mirror-explodes-s0387.html
+Grinding Metal Gate #1 · BigSoundBank  ·  https://bigsoundbank.com/grinding-metal-gate-1-s0303.html
+Door window, key and opening · BigSoundBank  ·  https://bigsoundbank.com/door-window-key-and-opening-s1496.html
+Door Slamming #4 · BigSoundBank  ·  https://bigsoundbank.com/door-slamming-4-s1501.html
+Automatic hatch, closing · BigSoundBank  ·  https://bigsoundbank.com/automatic-hatch-closing-s1804.html
+Electric strike #2 · BigSoundBank  ·  https://bigsoundbank.com/electric-strike-2-s3443.html
+Iron bar falls #2 · BigSoundBank  ·  https://bigsoundbank.com/iron-bar-falls-2-s0235.html
+Fall 2 sheet steel bars #1 · BigSoundBank  ·  https://bigsoundbank.com/fall-2-sheet-steel-bars-1-s1776.html
+Door squeaks and rubs #2 · BigSoundBank  ·  https://bigsoundbank.com/door-squeaks-and-rubs-2-s1160.html
+Punch #3 · BigSoundBank  ·  https://bigsoundbank.com/punches-3-s0806.html
+Punch #12 · BigSoundBank  ·  https://bigsoundbank.com/punch-12-s2467.html
+Footsteps, Shoe on Concrete · BigSoundBank  ·  https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html
+Steps on a Wooden Floor #1 · BigSoundBank  ·  https://bigsoundbank.com/steps-on-a-wooden-floor-1-s1515.html
+Mobile phone vibrator #2 · BigSoundBank  ·  https://bigsoundbank.com/mobile-phone-vibrator-2-s0023.html
+Ventilation #1 · BigSoundBank  ·  https://bigsoundbank.com/ventilation-1-s0032.html
+Computer 1 (Ventilation) · BigSoundBank  ·  https://bigsoundbank.com/computer-1-ventilation-s0125.html
+Raspberry Mouse, Single Click · BigSoundBank  ·  https://bigsoundbank.com/raspberry-mouse-single-click-s1735.html
+Zipper #2 · BigSoundBank  ·  https://bigsoundbank.com/zipper-2-s0270.html
+Paper · BigSoundBank  ·  https://bigsoundbank.com/paper-s0785.html
+Whoosh #4 · BigSoundBank  ·  https://bigsoundbank.com/whoosh-4-s1796.html
+Coins #2 · BigSoundBank  ·  https://bigsoundbank.com/coins-2-s0194.html
+Coin in cup #1 · BigSoundBank  ·  https://bigsoundbank.com/coin-in-cup-1-s0339.html
+Synthetic Coat Rubbed · BigSoundBank  ·  https://bigsoundbank.com/synthetic-coat-rubbed-s1104.html
+Cloth · BigSoundBank  ·  https://bigsoundbank.com/cloth-s0013.html
+Sword Through the Air · BigSoundBank  ·  https://bigsoundbank.com/sword-through-the-air-s0128.html
+Whoosh #10 · BigSoundBank  ·  https://bigsoundbank.com/whoosh-10-s1798.html
+Pen click · BigSoundBank  ·  https://bigsoundbank.com/pen-click-s0613.html
+Wind in a Tree · BigSoundBank  ·  https://bigsoundbank.com/wind-in-a-tree-s0659.html
+2 helicopters, landing and takeoff #5 · BigSoundBank  ·  https://bigsoundbank.com/2-helicopters-landing-and-takeoff-5-s2738.html
+AC Cobra Engine · BigSoundBank  ·  https://bigsoundbank.com/ac-cobra-engine-s0534.html
+Screeching Tires #1 · BigSoundBank  ·  https://bigsoundbank.com/screeching-tires-1-s2368.html
+Car (Passage at 90km / h) · BigSoundBank  ·  https://bigsoundbank.com/car-passage-at-90km-h-s0389.html
+Train in Station #1 · BigSoundBank  ·  https://bigsoundbank.com/train-in-station-1-s2723.html
+street_sounds_Seoul.wav by 3bagbrew  ·  https://freesound.org/people/3bagbrew/sounds/345026/
+Small waves and beach #1 · BigSoundBank  ·  https://bigsoundbank.com/small-waves-and-beach-1-s1446.html
+Elevator, 3 floors · BigSoundBank  ·  https://bigsoundbank.com/elevator-3-floors-s1711.html
+Escalator #3 · BigSoundBank  ·  https://bigsoundbank.com/escalator-3-s3066.html
+Rain on concrete · BigSoundBank  ·  https://bigsoundbank.com/rain-on-concrete-s1289.html
+Rain on car windshield · BigSoundBank  ·  https://bigsoundbank.com/rain-on-car-windshield-s1295.html
+Camera · BigSoundBank  ·  https://bigsoundbank.com/camera-s0011.html
+Cup on a table · BigSoundBank  ·  https://bigsoundbank.com/cup-on-a-table-s0627.html
+Spoon into a Mug of Coffee · BigSoundBank  ·  https://bigsoundbank.com/spoon-into-a-mug-of-coffee-s0410.html
+Swallows #1 · BigSoundBank  ·  https://bigsoundbank.com/swallows-1-s1015.html
+Heartbeat #2 · BigSoundBank  ·  https://bigsoundbank.com/heartbeat-2-s0244.html
+Breathless Man · BigSoundBank  ·  https://bigsoundbank.com/breathless-man-s1103.html
+Counter bell #1 · BigSoundBank  ·  https://bigsoundbank.com/counter-bell-s0479.html
+Car horn #4 · BigSoundBank  ·  https://bigsoundbank.com/car-horn-4-s0260.html
+67 Hz electrocardiogram · BigSoundBank  ·  https://bigsoundbank.com/67-hz-electrocardiogram-s0456.html
+Car on a Road · BigSoundBank  ·  https://bigsoundbank.com/car-on-a-road-s1286.html
+Steps in the Mud · BigSoundBank  ·  https://bigsoundbank.com/steps-in-the-mud-s0495.html
+Jumping on Concrete #2 · BigSoundBank  ·  https://bigsoundbank.com/jumping-on-concrete-2-s1836.html
+Bike on a road (MTB) · BigSoundBank  ·  https://bigsoundbank.com/bike-on-a-road-mtb-s1282.html
+Bell bike #1 · BigSoundBank  ·  https://bigsoundbank.com/bell-bike-1-s0028.html
+Fast Steps on Concrete · BigSoundBank  ·  https://bigsoundbank.com/fast-steps-on-concrete-s1318.html
+75 cm3 Motorcycle Acceleration · BigSoundBank  ·  https://bigsoundbank.com/75-cm3-motorcycle-acceleration-s0603.html
+Motor car #1 · BigSoundBank  ·  https://bigsoundbank.com/motor-car-1-s0290.html
+Street and Roads · BigSoundBank  ·  https://bigsoundbank.com/street-and-roads-s0608.html
+Applause from 40 People #2 · BigSoundBank  ·  https://bigsoundbank.com/applause-from-40-people-2-s3518.html
+Namdaemun street market, Seoul, Korea by dikolson  ·  https://freesound.org/people/dikolson/sounds/405399/
+Ambulance Passing Wail And Yelp.MP3 by theblockofsound235  ·  https://freesound.org/people/theblockofsound235/sounds/350949/
+
+
 SUIT
 
 Copyright (c) 2022, SUNN (http://sun.fo/suit),
