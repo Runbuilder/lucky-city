@@ -290,6 +290,23 @@ Namdaemun street market, Seoul, Korea by dikolson  ·  https://freesound.org/peo
 Ambulance Passing Wail And Yelp.MP3 by theblockofsound235  ·  https://freesound.org/people/theblockofsound235/sounds/350949/
 
 
+LUCKY CITY · 2026-12-21
+추가 효과음 / common/field/impact36.mp3
+Freesound. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+Trimmed, equalized and mixed in game. Sources checked 2026-12-21.
+
+qubodup   Clank Car Crash Collision
+https://freesound.org/people/qubodup/sounds/151624/
+squareal   Car Crash
+https://freesound.org/people/squareal/sounds/237375/
+craigsmith   S36-09 Metal foley for car crash
+https://freesound.org/people/craigsmith/sounds/675475/
+craigsmith   S37-12 Car crash
+https://freesound.org/people/craigsmith/sounds/675460/
+seenms   Drinking water from a glass
+https://freesound.org/people/seenms/sounds/422263/
+
+
 SUIT
 
 Copyright (c) 2022, SUNN (http://sun.fo/suit),
