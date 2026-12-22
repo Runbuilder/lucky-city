@@ -306,6 +306,14 @@ https://freesound.org/people/craigsmith/sounds/675460/
 seenms   Drinking water from a glass
 https://freesound.org/people/seenms/sounds/422263/
 
+한강 구름고가 차량 입수음 / common/field/river42.mp3
+BigSoundBank · 확인 2026-12-22 · CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+물에 떨어지는 소리와 파도 녹음을 잘라 속도, 음역, 좌우 위치와 음량을 조절해 섞었습니다.
+Splash, Big #1   https://bigsoundbank.com/splash-big-1-s1519.html
+Splash, Big #3   https://bigsoundbank.com/splash-big-3-s1521.html
+Cliff #1         https://bigsoundbank.com/cliff-1-s2570.html
+
 
 SUIT
 
